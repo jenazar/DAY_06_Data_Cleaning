@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "DAY_06",
+            "database": "${workspaceFolder:DAY_06}/Day06_practice.db"
+        }
+    ]
+}
